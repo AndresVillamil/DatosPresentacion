@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"e1ae68c4400695fa","x":-440,"y":60,"width":250,"height":60,"type":"text","text":""},
+		{"id":"5de02bd38ac2df89","x":-140,"y":-110,"width":400,"height":400,"type":"file","file":"Info Seguridad PS.md"},
+		{"id":"e94fcca992dad00b","x":-540,"y":-360,"width":520,"height":580,"type":"file","file":"seguridadPeopleSoft.md"},
+		{"id":"529cc01edad00458","x":100,"y":-280,"width":400,"height":400,"type":"file","file":"Sin título.canvas"}
+	],
+	"edges":[]
+}
