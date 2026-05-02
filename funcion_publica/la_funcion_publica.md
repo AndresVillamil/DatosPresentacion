@@ -15,7 +15,7 @@ Esta entidad es clave en la gestión del Estado colombiano. Sus funciones princi
 
 + Definir políticas de empleo público (cómo se contrata, evalúa y desarrolla a los servidores públicos)
 + Modernizar el Estado (mejorar procesos, eficiencia y atención al ciudadano)
-+ Promover la transparencia y buenas prácticas administrativas
++ Promover la transparencia y buenas prácticas administrativas [[Principios Fundamentales del Procedimiento Administrativo Colombiano]]
 + Diseñar modelos de gestión como el MIPG (Modelo Integrado de Planeación y Gestión)
 + Orientar a las entidades públicas en temas de organización interna
 
